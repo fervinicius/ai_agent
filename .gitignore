@@ -1,0 +1,33 @@
+Arquivos de variáveis de ambiente
+
+.env
+.env.local
+.env.*
+
+Ambientes Virtuais Python
+
+venv/
+env/
+.venv/
+
+Arquivos compilados do Python e cache (Não precisamos versionar isso)
+
+pycache/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+Arquivos de Sistema Operacional (Thumbs.db do Windows, .DS_Store do Mac)
+
+.DS_Store
+Thumbs.db
+
+Diretórios de IDEs (VSCode, PyCharm, etc)
+
+.vscode/
+.idea/
+
+PDFs de teste (Opcional, mas recomendado para não pesar seu repositório no GitHub)
+
+*.pdf
